@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# study launcher — start the local server and open the app.
+set -euo pipefail
+
+DIR="$(cd "$(dirname "$0")" && pwd)"
+PORT="${PORT:-8081}"
+URL="http://127.0.0.1:${PORT}/"
+
+# Start server if not already running.
+if ! curl -s -o /dev/null "$URL"; then
+  nohup python3 "$DIR/scripts/serve.py" "$PORT" \
+    >/tmp/study-server.log 2>&1 < /dev/null &
+  sleep 0.8
+fi
+
+nohup xdg-open "$URL" > /dev/null 2>&1 &

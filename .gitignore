@@ -1,0 +1,18 @@
+slides/
+nohup.out
+.obsidian/
+/dist/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.cache/
+.test/
+/build/
+/out/
+/coverage/
+
+# Frozen copies of a chapter before a wholesale rewrite (e.g. backups/d01-old-*).
+# Git history already holds the pre-rewrite blobs, so tracking them twice would
+# only duplicate them — and a stale copy that is tracked looks like live content.
+/backups/

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#282828">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>study</title>
+  <link rel="icon" type="image/png" sizes="96x96" href="icons/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="vendor/katex/dist/katex.min.css">
+  <link rel="stylesheet" href="vendor/highlightjs/gruvbox-dark.min.css">
+
+</head>
+
+<body>
+
+  <div class="tabs" id="tabs" role="tablist">
+    <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle sidebar">
+      ☰
+    </button>
+    <div id="tab-list"></div>
+    <div class="search-wrap">
+      <input id="search-input" type="search" placeholder="Search">
+      <button id="search-clear" aria-label="Clear search">&times;</button>
+    </div>
+    <div class="tabs-right">
+      <button id="sound-toggle" class="theme-toggle sound-toggle" aria-label="Sounds and radio" title="Reciters, radio &amp; ambience" aria-expanded="false">🎧</button>
+      <div class="sound-panel" id="sound-panel" hidden>
+        <div class="sound-panel-title">🎧 Reciters, radio &amp; ambience</div>
+        <div class="sound-subhead sound-subhead-main" id="stream-title" hidden>📻 Curated list <em>(needs internet)</em></div>
+        <div class="sound-list" id="stream-list"></div>
+        <div class="sound-status" id="sound-status" hidden></div>
+        <div class="sound-url-row">
+          <input id="sound-url" type="text" placeholder="Paste a YouTube or radio link" spellcheck="false" autocomplete="off">
+          <button class="btn" id="sound-url-go" aria-label="Play link">▶</button>
+        </div>
+        <div class="sound-row">
+          <label for="sound-volume">Volume</label>
+          <input id="sound-volume" type="range" min="0" max="100" value="50">
+        </div>
+        <button class="btn sound-stop" id="sound-stop">⏹ Stop</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="pomodoro" id="pomodoro" hidden>
+    <div class="pomodoro-inner" id="pomodoro-inner">
+      <div class="pomodoro-face pomodoro-front">
+        <button type="button" class="btn pomodoro-start" id="pomodoro-start" title="One 30-minute pomodoro">▶ 30:00</button>
+      </div>
+      <div class="pomodoro-face pomodoro-back" id="pomodoro-back" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div class="wrapper">
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <div id="sidebar-title">study</div>
+        <small id="sidebar-subtitle"></small>
+      </div>
+      <div id="step-list-wrap">
+        <div class="step-list" id="step-list"></div>
+      </div>
+    </nav>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+    <main class="content" id="content-area">
+      <div class="content-header">
+        <h1>PR</h1>
+        <div class="subtitle">Select a chapter to begin</div>
+      </div>
+    </main>
+  </div>
+
+  <div class="mobile-bottom-nav" id="mobile-bottom-nav">
+    <button id="mobile-prev" class="mobile-nav-btn" aria-label="Previous step">◀</button>
+    <button id="mobile-home" class="mobile-nav-btn mobile-nav-home" aria-label="Home">🏠</button>
+    <button id="mobile-menu" class="mobile-nav-btn mobile-nav-menu" aria-label="Menu">☰</button>
+    <button id="mobile-next" class="mobile-nav-btn" aria-label="Next step">▶</button>
+  </div>
+
+  <div class="note-overlay" id="note-overlay">
+    <div class="note-editor">
+      <div class="note-editor-header">
+        <h3>📝 Personal Note</h3>
+        <button class="note-close" id="note-close">&times;</button>
+      </div>
+      <textarea id="note-text" placeholder="Write your note here..."></textarea>
+      <div class="note-editor-footer">
+        <button class="btn btn-success" id="note-save">Save</button>
+        <button class="btn" id="note-delete">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="yt-host" id="sound-yt" hidden></div>
+
+  <script src="vendor/katex/dist/katex.min.js"></script>
+  <script src="vendor/katex/dist/contrib/auto-render.min.js"></script>
+  <script src="vendor/highlightjs/highlight.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

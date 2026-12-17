@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>study — Offline</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #282828; color: #ebdbb2; font-family: system-ui, sans-serif;
+      display: flex; align-items: center; justify-content: center;
+      min-height: 100vh; text-align: center; padding: 20px;
+    }
+    .offline-box { max-width: 400px; }
+    .offline-icon { font-size: 64px; margin-bottom: 16px; }
+    h1 { font-size: 24px; margin-bottom: 8px; color: #d79921; }
+    p { font-size: 14px; color: #928374; line-height: 1.6; margin-bottom: 20px; }
+    .retry-btn {
+      background: #d79921; color: #282828; border: none; border-radius: 8px;
+      padding: 12px 32px; font-size: 16px; font-weight: 700; cursor: pointer;
+    }
+    .retry-btn:active { opacity: 0.8; }
+  </style>
+</head>
+<body>
+  <div class="offline-box">
+    <div class="offline-icon">📡</div>
+    <h1>You're offline</h1>
+    <p>No internet connection. Cached chapters are still available — go back and open a chapter you studied before.</p>
+    <button class="retry-btn" onclick="location.reload()">Try Again</button>
+  </div>
+</body>
+</html>
