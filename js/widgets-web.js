@@ -1,6 +1,6 @@
-// WEB labs: JavaScript that actually runs, a DOM tree you can query, event
-// capture/bubble, and PHP/SQL behaviour without a server.
-// Same contract as the OS labs: the card writes a placeholder and this mounts.
+// Interactive labs: run JavaScript, query a DOM tree, step through events,
+// and explore form/SQL behaviour without a server.
+// The page writes a placeholder and this mounts.
 
 import { h, button, select, num, field, shell, textInput, textarea, table } from './widget-dom.js'
 import {

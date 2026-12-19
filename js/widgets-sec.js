@@ -1,6 +1,6 @@
-// SEC labs: the crypto arithmetic, a handshake you can step, a risk matrix,
+// Interactive labs: crypto arithmetic, a handshake you can step, a risk matrix,
 // a malware grid, an IDS log and a SYN-flood backlog.
-// Same contract as the OS labs: the card writes a placeholder and this mounts.
+// The page writes a placeholder and this mounts.
 
 import { h, button, select, num, field, shell, textInput, table } from './widget-dom.js'
 import {

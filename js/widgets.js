@@ -1,6 +1,6 @@
-// Interactive labs embedded in the OS cards. A card writes a single
-// placeholder — <div class="widget" data-widget="race"></div> — and this
-// module turns it into something you can step through, drag or toggle.
+// Interactive labs. A page writes a single placeholder —
+// <div class="widget" data-widget="race"></div> — and this module turns it into
+// something you can step through, drag or toggle.
 // All the arithmetic lives in sim.js so it can be tested without a DOM.
 
 import {
